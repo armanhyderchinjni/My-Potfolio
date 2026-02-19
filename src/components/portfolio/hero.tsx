@@ -5,7 +5,6 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { ArrowRight, Terminal, Briefcase, GraduationCap } from 'lucide-react'
 import { Button } from '@/components/ui/button'
-import { PORTFOLIO_ASSETS } from './assets'
 
 export function Hero() {
   return (
@@ -76,7 +75,7 @@ export function Hero() {
               
               <div className="relative h-full w-full bg-slate-200 rounded-3xl overflow-hidden shadow-2xl animate-float">
                 <Image 
-                  src={PORTFOLIO_ASSETS.profileImage}
+                  src="/profile.jpg"
                   alt="Hasnian Hyder"
                   fill
                   className="object-cover"

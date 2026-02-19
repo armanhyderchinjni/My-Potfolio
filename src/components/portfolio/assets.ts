@@ -1,11 +1,4 @@
 /**
- * @fileOverview Centralized asset management for the portfolio.
- * Place your physical image files in the /public folder and reference them here.
+ * @fileOverview This file is no longer used. Assets are served from the /public folder.
  */
-
-export const PORTFOLIO_ASSETS = {
-  // To use your own photo: 
-  // 1. Rename your photo to 'profile.jpg'
-  // 2. Put it in the 'public' folder of this project
-  profileImage: "/profile.jpg",
-};
+export const OBSOLETE_ASSETS = {};

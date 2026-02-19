@@ -7,7 +7,7 @@ import {
   ChartTooltipContent 
 } from "@/components/ui/chart"
 import { PolarAngleAxis, PolarGrid, Radar, RadarChart } from "recharts"
-import { Code2, Database, Layout, MessageSquare, Target, Users } from 'lucide-react'
+import { MessageSquare, Target, Users, Layout } from 'lucide-react'
 
 const techSkills = [
   { subject: 'React/Next.js', A: 90, fullMark: 100 },
@@ -55,8 +55,8 @@ export function Skills() {
             <div className="absolute top-0 left-0 w-full h-full opacity-5 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-accent via-transparent to-transparent"></div>
             <h3 className="text-center font-headline font-bold text-xl mb-8">Technical Proficiency</h3>
             
-            <ChartContainer config={{ A: { label: 'Skill Level', color: 'hsl(var(--primary))' } }} className="h-full w-full">
-              <RadarChart data={techSkills}>
+            <ChartContainer config={{ A: { label: 'Skill Level', color: 'hsl(var(--accent))' } }} className="h-[350px] w-full">
+              <RadarChart data={techSkills} cx="50%" cy="50%" outerRadius="80%">
                 <PolarGrid stroke="hsl(var(--muted-foreground))" strokeOpacity={0.2} />
                 <PolarAngleAxis 
                   dataKey="subject" 
