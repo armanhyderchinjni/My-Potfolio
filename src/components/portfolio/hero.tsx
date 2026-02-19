@@ -77,7 +77,7 @@ export function Hero() {
               
               <div className="relative h-full w-full bg-slate-200 rounded-3xl overflow-hidden shadow-2xl animate-float">
                 <Image 
-                  src="/profile.jpg"
+                  src="/mypic.png"
                   alt="Hasnian Hyder"
                   fill
                   className="object-cover"
