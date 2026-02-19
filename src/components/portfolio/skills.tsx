@@ -6,7 +6,7 @@ import {
   ChartTooltip, 
   ChartTooltipContent 
 } from "@/components/ui/chart"
-import { PolarAngleAxis, PolarGrid, Radar, RadarChart, ResponsiveContainer } from "recharts"
+import { PolarAngleAxis, PolarGrid, Radar, RadarChart } from "recharts"
 import { Code2, Database, Layout, MessageSquare, Target, Users } from 'lucide-react'
 
 const techSkills = [
@@ -56,23 +56,21 @@ export function Skills() {
             <h3 className="text-center font-headline font-bold text-xl mb-8">Technical Proficiency</h3>
             
             <ChartContainer config={{ A: { label: 'Skill Level', color: 'hsl(var(--primary))' } }} className="h-full w-full">
-              <ResponsiveContainer width="100%" height="100%">
-                <RadarChart cx="50%" cy="50%" outerRadius="80%" data={techSkills}>
-                  <PolarGrid stroke="hsl(var(--muted-foreground))" strokeOpacity={0.2} />
-                  <PolarAngleAxis 
-                    dataKey="subject" 
-                    tick={{ fill: 'hsl(var(--muted-foreground))', fontSize: 12, fontWeight: 500 }}
-                  />
-                  <Radar
-                    name="Skill"
-                    dataKey="A"
-                    stroke="hsl(var(--accent))"
-                    fill="hsl(var(--accent))"
-                    fillOpacity={0.5}
-                  />
-                  <ChartTooltip content={<ChartTooltipContent />} />
-                </RadarChart>
-              </ResponsiveContainer>
+              <RadarChart data={techSkills}>
+                <PolarGrid stroke="hsl(var(--muted-foreground))" strokeOpacity={0.2} />
+                <PolarAngleAxis 
+                  dataKey="subject" 
+                  tick={{ fill: 'hsl(var(--muted-foreground))', fontSize: 12, fontWeight: 500 }}
+                />
+                <Radar
+                  name="Skill"
+                  dataKey="A"
+                  stroke="hsl(var(--accent))"
+                  fill="hsl(var(--accent))"
+                  fillOpacity={0.5}
+                />
+                <ChartTooltip content={<ChartTooltipContent />} />
+              </RadarChart>
             </ChartContainer>
           </div>
         </div>

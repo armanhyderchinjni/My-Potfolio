@@ -63,6 +63,7 @@ export function Projects() {
                     fill
                     className="object-cover transition-transform duration-700 group-hover:scale-110"
                     data-ai-hint={img?.imageHint || "web dashboard"}
+                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-4">
                     <Button size="icon" variant="secondary" className="rounded-full" asChild>

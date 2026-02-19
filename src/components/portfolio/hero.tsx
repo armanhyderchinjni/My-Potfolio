@@ -83,6 +83,8 @@ export function Hero() {
                   fill
                   className="object-cover"
                   data-ai-hint="professional headshot"
+                  priority
+                  sizes="(max-width: 768px) 100vw, 50vw"
                 />
               </div>
 
