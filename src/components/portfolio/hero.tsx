@@ -5,11 +5,9 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { ArrowRight, Terminal, Briefcase, GraduationCap } from 'lucide-react'
 import { Button } from '@/components/ui/button'
-import { PlaceHolderImages } from '@/lib/placeholder-images'
+import { PORTFOLIO_ASSETS } from './assets'
 
 export function Hero() {
-  const profileImg = PlaceHolderImages.find(img => img.id === 'profile-pic')
-
   return (
     <section id="about" className="relative min-h-screen flex items-center pt-20 overflow-hidden">
       {/* Background elements */}
@@ -78,11 +76,10 @@ export function Hero() {
               
               <div className="relative h-full w-full bg-slate-200 rounded-3xl overflow-hidden shadow-2xl animate-float">
                 <Image 
-                  src={profileImg?.imageUrl || "https://picsum.photos/seed/profile/600/600"}
+                  src={PORTFOLIO_ASSETS.profileImage}
                   alt="Hasnian Hyder"
                   fill
                   className="object-cover"
-                  data-ai-hint="professional headshot"
                   priority
                   sizes="(max-width: 768px) 100vw, 50vw"
                 />
