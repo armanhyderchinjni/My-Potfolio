@@ -37,6 +37,7 @@ export function Hero() {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div className="flex items-center gap-3 p-4 glass-card rounded-xl">
                 <div className="p-2 bg-primary/10 rounded-lg text-primary">
+                  <span className="sr-only">Education Icon</span>
                   <GraduationCap className="w-5 h-5" />
                 </div>
                 <div>
@@ -46,6 +47,7 @@ export function Hero() {
               </div>
               <div className="flex items-center gap-3 p-4 glass-card rounded-xl">
                 <div className="p-2 bg-accent/10 rounded-lg text-accent">
+                  <span className="sr-only">Experience Icon</span>
                   <Briefcase className="w-5 h-5" />
                 </div>
                 <div>

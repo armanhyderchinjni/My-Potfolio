@@ -1,0 +1,2 @@
+Place your static assets like "profile.jpg" in this folder.
+Next.js will serve them from the root path (e.g., /profile.jpg).
